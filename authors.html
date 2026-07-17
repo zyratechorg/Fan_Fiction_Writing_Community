@@ -20,6 +20,7 @@
       border: 1px solid var(--bs-border-color);
       color: var(--bs-primary);
     }
+
     .pagination .page-item:not(.disabled) .page-link:hover {
       background-color: var(--bs-primary);
       color: #fff;
@@ -27,6 +28,7 @@
       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
       border-color: var(--bs-primary);
     }
+
     .pagination .page-item.active .page-link {
       background-color: var(--bs-primary);
       color: #fff;
@@ -34,10 +36,11 @@
       border-radius: 8px;
       box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
     }
+
     .pagination .page-item.disabled .page-link {
       opacity: 0.6;
     }
-    
+
     /* Author Avatar Styling */
     .author-item .card-img-top {
       height: 160px !important;
@@ -46,10 +49,10 @@
       margin: 24px auto 0 !important;
       object-fit: cover !important;
       object-position: top center !important;
-      box-shadow: 0 8px 16px rgba(0,0,0,0.1) !important;
+      box-shadow: 0 8px 16px rgba(0, 0, 0, 0.1) !important;
       border: 4px solid var(--bs-body-bg) !important;
     }
-    
+
     /* Follow Button Styling */
     .author-item .btn-outline-primary-custom {
       color: var(--bs-primary);
@@ -58,9 +61,10 @@
       transition: all 0.3s ease !important;
       font-weight: 500;
     }
+
     .author-item .btn-outline-primary-custom:hover {
       transform: translateY(-2px) !important;
-      box-shadow: 0 6px 15px rgba(0,0,0,0.15) !important;
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15) !important;
       background-color: var(--bs-primary) !important;
       color: #fff !important;
     }
@@ -73,8 +77,8 @@
   <nav class="navbar navbar-expand-xl navbar-custom sticky-top">
     <div class="container">
       <a class="navbar-brand" href="index.html">
-        <i class="ph-fill ph-book-open-text me-2 text-primary" style="font-size: 1.5rem;"></i>
-        FanFicHub
+        <img src="assets/images/logimg_light.png" alt="FanFicHub Logo" class="logo-img logo-light">
+        <img src="assets/images/logimg_dark.png" alt="FanFicHub Logo" class="logo-img logo-dark">
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
         aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -109,7 +113,7 @@
           <button id="rtlToggle" class="btn btn-outline-secondary btn-sm border-0" aria-label="Toggle RTL"><i
               class="ph-bold ph-arrows-left-right"></i></button>
           <a href="login.html" class="btn btn-outline-custom ms-2">Login</a>
-          <a href="dashboard.html" class="btn btn-primary-custom">Dashboard</a>
+          <a href="user-dashboard.html" class="btn btn-primary-custom">Dashboard</a>
         </div>
       </div>
     </div>
@@ -122,7 +126,9 @@
     <div class="container position-relative z-1 py-4">
       <div class="p-4 shadow-lg mx-auto" style="max-width: 800px;">
         <h1 class="display-4 fw-bold mb-3"><span class="gradient-text-light">Discover Authors</span></h1>
-        <p class="lead text-white fw-semibold mx-auto" style="max-width: 600px;">Follow talented writers and never miss a new chapter. Discover incredible storytellers who bring your favorite characters and immersive worlds to life in completely new and exciting ways.</p>
+        <p class="lead text-white fw-semibold mx-auto" style="max-width: 600px;">Follow talented writers and never miss
+          a new chapter. Discover incredible storytellers who bring your favorite characters and immersive worlds to
+          life in completely new and exciting ways.</p>
       </div>
     </div>
   </section>
@@ -132,8 +138,8 @@
     <div class="row g-4" id="authorsGrid">
       <div class="col-12 col-sm-6 col-12 col-sm-6 col-md-4 author-item">
         <div class="card premium-hover card-custom h-100 border-0 shadow-sm text-center hover-lift overflow-hidden">
-          <img src="assets/images/auth/1.png" class="card-img-top object-fit-cover"
-            style="height: 200px; width: 100%;" alt="Author Avatar">
+          <img src="assets/images/auth/1.png" class="card-img-top object-fit-cover" style="height: 200px; width: 100%;"
+            alt="Author Avatar">
           <div class="card-body d-flex flex-column pt-4">
             <h5 class="fw-bold mb-1">Eiichiro Oda</h5>
             <p class="text-muted small mb-3">@oda_sensei</p>
@@ -155,8 +161,8 @@
       </div>
       <div class="col-12 col-sm-6 col-12 col-sm-6 col-md-4 author-item">
         <div class="card premium-hover card-custom h-100 border-0 shadow-sm text-center hover-lift overflow-hidden">
-          <img src="assets/images/auth/2.png" class="card-img-top object-fit-cover"
-            style="height: 200px; width: 100%;" alt="Author Avatar">
+          <img src="assets/images/auth/2.png" class="card-img-top object-fit-cover" style="height: 200px; width: 100%;"
+            alt="Author Avatar">
           <div class="card-body d-flex flex-column pt-4">
             <h5 class="fw-bold mb-1">Masashi Kishimoto</h5>
             <p class="text-muted small mb-3">@kishimoto</p>
@@ -178,8 +184,8 @@
       </div>
       <div class="col-12 col-sm-6 col-12 col-sm-6 col-md-4 author-item">
         <div class="card premium-hover card-custom h-100 border-0 shadow-sm text-center hover-lift overflow-hidden">
-          <img src="assets/images/auth/3.png" class="card-img-top object-fit-cover"
-            style="height: 200px; width: 100%;" alt="Author Avatar">
+          <img src="assets/images/auth/3.png" class="card-img-top object-fit-cover" style="height: 200px; width: 100%;"
+            alt="Author Avatar">
           <div class="card-body d-flex flex-column pt-4">
             <h5 class="fw-bold mb-1">Stan Lee</h5>
             <p class="text-muted small mb-3">@stan_the_man</p>
@@ -201,8 +207,8 @@
       </div>
       <div class="col-12 col-sm-6 col-12 col-sm-6 col-md-4 author-item">
         <div class="card premium-hover card-custom h-100 border-0 shadow-sm text-center hover-lift overflow-hidden">
-          <img src="assets/images/auth/4.png" class="card-img-top object-fit-cover"
-            style="height: 200px; width: 100%;" alt="Author Avatar">
+          <img src="assets/images/auth/4.png" class="card-img-top object-fit-cover" style="height: 200px; width: 100%;"
+            alt="Author Avatar">
           <div class="card-body d-flex flex-column pt-4">
             <h5 class="fw-bold mb-1">Akira Toriyama</h5>
             <p class="text-muted small mb-3">@toriyama</p>
@@ -246,8 +252,8 @@
       </div>
       <div class="col-12 col-sm-6 col-12 col-sm-6 col-md-4 author-item">
         <div class="card premium-hover card-custom h-100 border-0 shadow-sm text-center hover-lift overflow-hidden">
-          <img src="assets/images/auth/6.png" class="card-img-top object-fit-cover"
-            style="height: 200px; width: 100%;" alt="Author Avatar">
+          <img src="assets/images/auth/6.png" class="card-img-top object-fit-cover" style="height: 200px; width: 100%;"
+            alt="Author Avatar">
           <div class="card-body d-flex flex-column pt-4">
             <h5 class="fw-bold mb-1">Stephen King</h5>
             <p class="text-muted small mb-3">@stephen_king</p>
@@ -315,8 +321,8 @@
       </div>
       <div class="col-12 col-sm-6 col-12 col-sm-6 col-md-4 author-item">
         <div class="card premium-hover card-custom h-100 border-0 shadow-sm text-center hover-lift overflow-hidden">
-          <img src="assets/images/auth/9.png" class="card-img-top object-fit-cover"
-            style="height: 200px; width: 100%;" alt="Author Avatar">
+          <img src="assets/images/auth/9.png" class="card-img-top object-fit-cover" style="height: 200px; width: 100%;"
+            alt="Author Avatar">
           <div class="card-body d-flex flex-column pt-4">
             <h5 class="fw-bold mb-1">Rick Riordan</h5>
             <p class="text-muted small mb-3">@uncle_rick</p>
@@ -338,8 +344,8 @@
       </div>
       <div class="col-12 col-sm-6 col-12 col-sm-6 col-md-4 author-item">
         <div class="card premium-hover card-custom h-100 border-0 shadow-sm text-center hover-lift overflow-hidden">
-          <img src="assets/images/auth/10.png" class="card-img-top object-fit-cover"
-            style="height: 200px; width: 100%;" alt="Author Avatar">
+          <img src="assets/images/auth/10.png" class="card-img-top object-fit-cover" style="height: 200px; width: 100%;"
+            alt="Author Avatar">
           <div class="card-body d-flex flex-column pt-4">
             <h5 class="fw-bold mb-1">Suzanne Collins</h5>
             <p class="text-muted small mb-3">@s_collins</p>
@@ -361,8 +367,8 @@
       </div>
       <div class="col-12 col-sm-6 col-12 col-sm-6 col-md-4 author-item">
         <div class="card premium-hover card-custom h-100 border-0 shadow-sm text-center hover-lift overflow-hidden">
-          <img src="assets/images/auth/11.png" class="card-img-top object-fit-cover"
-            style="height: 200px; width: 100%;" alt="Author Avatar">
+          <img src="assets/images/auth/11.png" class="card-img-top object-fit-cover" style="height: 200px; width: 100%;"
+            alt="Author Avatar">
           <div class="card-body d-flex flex-column pt-4">
             <h5 class="fw-bold mb-1">Tite Kubo</h5>
             <p class="text-muted small mb-3">@kubo_tite</p>
@@ -424,19 +430,23 @@
       <div class="row g-4">
         <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 text-start">
           <a class="navbar-brand mb-3 justify-content-start" href="index.html">
-            <i class="ph-fill ph-book-open-text me-2 text-primary" style="font-size: 1.5rem;"></i>
-            FanFicHub
+            <img src="assets/images/logimg_light.png" alt="FanFicHub Logo" class="logo-img logo-light">
+            <img src="assets/images/logimg_dark.png" alt="FanFicHub Logo" class="logo-img logo-dark">
           </a>
-          <p class="text-muted"><bdi>Empowering writers to share their imagination with readers around the world.</bdi></p>
+          <p class="text-muted"><bdi>Empowering writers to share their imagination with readers around the world.</bdi>
+          </p>
           <div class="d-flex gap-3 mt-4">
-            <a href="#" class="text-muted hover-primary" aria-label="Facebook"><i class="ph-fill ph-facebook-logo fs-4"></i></a>
-            <a href="#" class="text-muted hover-primary" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo fs-4"></i></a>
-            <a href="#" class="text-muted hover-primary" aria-label="Instagram"><i class="ph-fill ph-instagram-logo fs-4"></i></a>
+            <a href="#" class="text-muted hover-primary" aria-label="Facebook"><i
+                class="ph-fill ph-facebook-logo fs-4"></i></a>
+            <a href="#" class="text-muted hover-primary" aria-label="LinkedIn"><i
+                class="ph-fill ph-linkedin-logo fs-4"></i></a>
+            <a href="#" class="text-muted hover-primary" aria-label="Instagram"><i
+                class="ph-fill ph-instagram-logo fs-4"></i></a>
             <a href="#" class="text-muted hover-primary" aria-label="X"><i class="ph-fill ph-x-logo fs-4"></i></a>
           </div>
         </div>
         <div class="col-lg-2 col-md-6 mb-4 mb-lg-0 text-start">
-          <h4 class="footer-title h6">Quick Links</h4>
+          <h4 class="footer-title">Quick Links</h4>
           <ul class="list-unstyled p-0">
             <li class="mb-2"><a href="about.html">About Us</a></li>
             <li class="mb-2"><a href="blog.html">Community</a></li>
@@ -444,7 +454,7 @@
           </ul>
         </div>
         <div class="col-lg-2 col-md-6 mb-4 mb-lg-0 text-start">
-          <h4 class="footer-title h6">Explore</h4>
+          <h4 class="footer-title">Explore</h4>
           <ul class="list-unstyled p-0">
             <li class="mb-2"><a href="explore-stories.html">Top Stories</a></li>
             <li class="mb-2"><a href="fandoms.html">Trending Fandoms</a></li>
@@ -452,7 +462,7 @@
           </ul>
         </div>
         <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 text-start">
-          <h4 class="footer-title h6">Newsletter</h4>
+          <h4 class="footer-title">Newsletter</h4>
           <p class="text-muted small"><bdi>Subscribe to get the latest writing tips and updates.</bdi></p>
           <form class="d-flex flex-column flex-sm-row gap-2 needs-validation" novalidate>
             <input type="email" class="form-control form-control-custom" placeholder="Enter Email" required>

@@ -23,8 +23,8 @@
   <nav class="navbar navbar-expand-xl navbar-custom sticky-top">
     <div class="container">
       <a class="navbar-brand" href="index.html">
-        <i class="ph-fill ph-book-open-text me-2 text-primary" style="font-size: 1.5rem;"></i>
-        FanFicHub
+        <img src="assets/images/logimg_light.png" alt="FanFicHub Logo" class="logo-img logo-light">
+        <img src="assets/images/logimg_dark.png" alt="FanFicHub Logo" class="logo-img logo-dark">
       </a>
       <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav"
         aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation">
@@ -59,7 +59,7 @@
           <button id="rtlToggle" class="btn btn-outline-secondary btn-sm border-0" aria-label="Toggle RTL"><i
               class="ph-bold ph-arrows-left-right"></i></button>
           <a href="login.html" class="btn btn-outline-custom ms-2">Login</a>
-          <a href="dashboard.html" class="btn btn-primary-custom">Dashboard</a>
+          <a href="user-dashboard.html" class="btn btn-primary-custom">Dashboard</a>
         </div>
       </div>
     </div>
@@ -75,14 +75,16 @@
           <div class="p-5 shadow-lg mx-auto" style="max-width: 900px;">
             <h1 class="display-3 fw-bold mb-4 text-white">Write Stories.<br><span class="gradient-text-light">Expand
                 Universes.</span><br>Share Your Imagination.</h1>
-            <p class="lead mb-5 text-white fw-semibold mx-auto" style="max-width: 700px;">Publish fan fiction inspired by
+            <p class="lead mb-5 text-white fw-semibold mx-auto" style="max-width: 700px;">Publish fan fiction inspired
+              by
               your favorite worlds, build an audience, receive
               feedback, and join thousands of passionate writers.</p>
             <div class="d-flex flex-column flex-sm-row justify-content-center gap-3">
-              <a href="dashboard.html"
+              <a href="user-dashboard.html"
                 class="btn btn-primary-custom btn-lg px-5 py-3 shadow hover-lift premium-hover rounded-pill text-nowrap fs-5 fw-semibold">Start
                 Writing</a>
-              <a href="#featured" class="btn btn-outline-light btn-lg px-5 py-3 hover-lift rounded-pill text-nowrap fs-5 fw-semibold">Explore
+              <a href="#featured"
+                class="btn btn-outline-light btn-lg px-5 py-3 hover-lift rounded-pill text-nowrap fs-5 fw-semibold">Explore
                 Stories</a>
             </div>
           </div>
@@ -98,7 +100,7 @@
       <div class="row g-4 justify-content-center">
         <!-- Story 1 -->
         <div class="col-12 col-sm-6 col-xl-4">
-          <div class="story-card card h-100 border-0 shadow-sm ">
+          <div class="story-card card h-100 border-0 shadow-sm">
             <img src="assets/images/Echoes of Andromeda.jfif" class="card-img-top" alt="Story Cover" loading="lazy">
             <div class="story-card-body p-4 d-flex flex-column h-100">
               <div class="mb-2">
@@ -106,7 +108,7 @@
                 <span class="badge bg-secondary"><img src="assets/images/marvel_logo_v2.png" alt="Marvel Logo"
                     style="height: 20px; width: auto; margin-right: 6px; object-fit: contain; vertical-align: middle;">Marvel</span>
               </div>
-              <h3 class="story-card-title h5 mt-2 mb-3">Echoes of Andromeda</h3>
+              <h3 class="story-card-title mt-2 mb-3">Echoes of Andromeda</h3>
               <p class="story-card-text flex-grow-1">A continuation of the beloved series where the crew
                 faces a new unknown threat from the deep cosmos.</p>
               <div class="story-stats d-flex flex-wrap gap-3 mb-3 small fw-medium">
@@ -123,14 +125,14 @@
         </div>
         <!-- Story 2 -->
         <div class="col-12 col-sm-6 col-xl-4">
-          <div class="story-card card h-100 border-0 shadow-sm ">
+          <div class="story-card card h-100 border-0 shadow-sm">
             <img src="assets/images/The Dragon's Legacy.jpg" class="card-img-top" alt="Story Cover" loading="lazy">
             <div class="story-card-body p-4 d-flex flex-column h-100">
               <div class="mb-2">
                 <span class="badge bg-primary me-1">Fantasy</span>
                 <span class="badge bg-secondary">Harry Potter</span>
               </div>
-              <h3 class="story-card-title h5 mt-2 mb-3">The Dragon's Legacy</h3>
+              <h3 class="story-card-title mt-2 mb-3">The Dragon's Legacy</h3>
               <p class="story-card-text flex-grow-1">In a world where magic is outlawed, a young wizard must
                 hide his powers to survive.</p>
               <div class="story-stats d-flex flex-wrap gap-3 mb-3 small fw-medium">
@@ -147,14 +149,14 @@
         </div>
         <!-- Story 3 -->
         <div class="col-12 col-sm-6 col-xl-4">
-          <div class="story-card card h-100 border-0 shadow-sm ">
+          <div class="story-card card h-100 border-0 shadow-sm">
             <img src="assets/images/romance.png" class="card-img-top" alt="Story Cover" loading="lazy">
             <div class="story-card-body p-4 d-flex flex-column h-100">
               <div class="mb-2">
                 <span class="badge bg-primary me-1">Romance</span>
                 <span class="badge bg-secondary">Anime</span>
               </div>
-              <h3 class="story-card-title h5 mt-2 mb-3">A Walk in the Rain</h3>
+              <h3 class="story-card-title mt-2 mb-3">A Walk in the Rain</h3>
               <p class="story-card-text flex-grow-1">Two strangers meet during a storm, and their lives
                 intertwine in ways they never expected.</p>
               <div class="story-stats d-flex flex-wrap gap-3 mb-3 small fw-medium">
@@ -182,7 +184,7 @@
           <div class="p-5 shadow-sm h-100  border border-secondary hover-lift premium-hover"
             style="border-radius: var(--radius-card);">
             <div class="fs-1 mb-3"><i class="ph-fill ph-pencil-simple-line text-primary"></i></div>
-            <h3 class="h4 fw-bold">Unlimited Story Publishing</h3>
+            <h3 class="fw-bold">Unlimited Story Publishing</h3>
             <p class="text-muted">Publish as many stories as you like and update chapters anytime.</p>
           </div>
         </div>
@@ -190,7 +192,7 @@
           <div class="p-5 shadow-sm h-100  border border-secondary hover-lift premium-hover"
             style="border-radius: var(--radius-card);">
             <div class="fs-1 mb-3"><i class="ph-fill ph-heart text-danger align-middle me-1"></i></div>
-            <h3 class="h4 fw-bold">Reader Kudos & Comments</h3>
+            <h3 class="fw-bold">Reader Kudos & Comments</h3>
             <p class="text-muted">Receive instant appreciation and interact with your growing audience.</p>
           </div>
         </div>
@@ -198,7 +200,7 @@
           <div class="p-5 shadow-sm h-100  border border-secondary hover-lift premium-hover"
             style="border-radius: var(--radius-card);">
             <div class="fs-1 mb-3"><i class="ph-fill ph-chart-bar text-primary"></i></div>
-            <h3 class="h4 fw-bold">Story Analytics</h3>
+            <h3 class="fw-bold">Story & Character Analytics</h3>
             <p class="text-muted">Track readers, engagement, bookmarks, and kudos from your dashboard.</p>
           </div>
         </div>
@@ -212,9 +214,10 @@
       <h2 class="text-center mb-5">Join Thousands of Creators</h2>
       <div class="row g-4 justify-content-center">
         <div class="col-12 col-sm-6 col-xl-4">
-          <div class="card p-4 h-100 border border-secondary shadow-sm text-center ">
+          <div class="card p-4 h-100 border border-secondary shadow-sm text-center">
             <div class="text-warning mb-2">★★★★★</div>
-            <p class="fst-italic text-muted flex-grow-1">"I found thousands of readers for my stories. The community here is
+            <p class="fst-italic text-muted flex-grow-1">"I found thousands of readers for my stories. The community
+              here is
               incredibly supportive."</p>
             <img src="assets/images/person_emily.png" alt="Emily" class="rounded-circle mx-auto mt-3 mb-2"
               style="width: 60px; height: 60px; object-fit: cover;">
@@ -222,9 +225,10 @@
           </div>
         </div>
         <div class="col-12 col-sm-6 col-xl-4">
-          <div class="card p-4 h-100 border border-secondary shadow-sm text-center ">
+          <div class="card p-4 h-100 border border-secondary shadow-sm text-center">
             <div class="text-warning mb-2">★★★★★</div>
-            <p class="fst-italic text-muted flex-grow-1">"The advanced tagging system helped me discover exactly the kind of
+            <p class="fst-italic text-muted flex-grow-1">"The advanced tagging system helped me discover exactly the
+              kind of
               stories I love to read."</p>
             <img src="assets/images/person_daniel.png" alt="Daniel" class="rounded-circle mx-auto mt-3 mb-2"
               style="width: 60px; height: 60px; object-fit: cover;">
@@ -232,9 +236,10 @@
           </div>
         </div>
         <div class="col-12 col-sm-6 col-xl-4">
-          <div class="card p-4 h-100 border border-secondary shadow-sm text-center ">
+          <div class="card p-4 h-100 border border-secondary shadow-sm text-center">
             <div class="text-warning mb-2">★★★★★</div>
-            <p class="fst-italic text-muted flex-grow-1">"My stories receive feedback every day. The dashboard makes managing
+            <p class="fst-italic text-muted flex-grow-1">"My stories receive feedback every day. The dashboard makes
+              managing
               everything so easy."</p>
             <img src="assets/images/person_sophia.png" alt="Sophia" class="rounded-circle mx-auto mt-3 mb-2"
               style="width: 60px; height: 60px; object-fit: cover;">
@@ -301,32 +306,36 @@
       <h2 class="text-center mb-4"><span class="gradient-text">Top Authors This Week</span></h2>
       <div class="row g-4">
         <div class="col-md-3 col-sm-6">
-          <div class="card border border-secondary shadow-sm text-center p-4 hover-lift ">
-            <img src="assets/images/team_alice.png" alt="Author" class="rounded-circle mx-auto mb-3" style="width: 80px; height: 80px; object-fit: cover; border: 3px solid var(--color-primary);">
+          <div class="card border border-secondary shadow-sm text-center p-4 hover-lift">
+            <img src="assets/images/team_alice.png" alt="Author" class="rounded-circle mx-auto mb-3"
+              style="width: 80px; height: 80px; object-fit: cover; border: 3px solid var(--color-primary);">
             <h5 class="fw-bold mb-1">Alice Writer</h5>
             <p class="text-muted small mb-3">1.2M Reads</p>
             <button class="btn btn-outline-primary btn-sm rounded-pill w-100 fw-bold">Follow</button>
           </div>
         </div>
         <div class="col-md-3 col-sm-6">
-          <div class="card border border-secondary shadow-sm text-center p-4 hover-lift ">
-            <img src="assets/images/team_bob.png" alt="Author" class="rounded-circle mx-auto mb-3" style="width: 80px; height: 80px; object-fit: cover; border: 3px solid var(--color-primary);">
+          <div class="card border border-secondary shadow-sm text-center p-4 hover-lift">
+            <img src="assets/images/team_bob.png" alt="Author" class="rounded-circle mx-auto mb-3"
+              style="width: 80px; height: 80px; object-fit: cover; border: 3px solid var(--color-primary);">
             <h5 class="fw-bold mb-1">Bob Stories</h5>
             <p class="text-muted small mb-3">900k Reads</p>
             <button class="btn btn-outline-primary btn-sm rounded-pill w-100 fw-bold">Follow</button>
           </div>
         </div>
         <div class="col-md-3 col-sm-6">
-          <div class="card border border-secondary shadow-sm text-center p-4 hover-lift ">
-            <img src="assets/images/team_charlie.png" alt="Author" class="rounded-circle mx-auto mb-3" style="width: 80px; height: 80px; object-fit: cover; border: 3px solid var(--color-primary);">
+          <div class="card border border-secondary shadow-sm text-center p-4 hover-lift">
+            <img src="assets/images/team_charlie.png" alt="Author" class="rounded-circle mx-auto mb-3"
+              style="width: 80px; height: 80px; object-fit: cover; border: 3px solid var(--color-primary);">
             <h5 class="fw-bold mb-1">Charlie Pen</h5>
             <p class="text-muted small mb-3">850k Reads</p>
             <button class="btn btn-outline-primary btn-sm rounded-pill w-100 fw-bold">Follow</button>
           </div>
         </div>
         <div class="col-md-3 col-sm-6">
-          <div class="card border border-secondary shadow-sm text-center p-4 hover-lift ">
-            <img src="assets/images/author_magic.png" alt="Author" class="rounded-circle mx-auto mb-3" style="width: 80px; height: 80px; object-fit: cover; border: 3px solid var(--color-primary);">
+          <div class="card border border-secondary shadow-sm text-center p-4 hover-lift">
+            <img src="assets/images/author_magic.png" alt="Author" class="rounded-circle mx-auto mb-3"
+              style="width: 80px; height: 80px; object-fit: cover; border: 3px solid var(--color-primary);">
             <h5 class="fw-bold mb-1">Magic Words</h5>
             <p class="text-muted small mb-3">800k Reads</p>
             <button class="btn btn-outline-primary btn-sm rounded-pill w-100 fw-bold">Follow</button>
@@ -343,25 +352,33 @@
       <div class="row g-4 justify-content-center">
         <div class="col-12 col-sm-6 col-xl-4">
           <div class="p-4 border border-secondary rounded shadow-sm  h-100 hover-lift">
-            <div class="d-inline-flex align-items-center justify-content-center bg-primary text-white rounded-circle mb-4" style="width: 60px; height: 60px; font-size: 24px;">
+            <div
+              class="d-inline-flex align-items-center justify-content-center bg-primary text-white rounded-circle mb-4"
+              style="width: 60px; height: 60px; font-size: 24px;">
               1
             </div>
             <h4 class="fw-bold mb-3">Create an Account</h4>
-            <p class="text-muted">Sign up in seconds and join a community of thousands of passionate readers and writers.</p>
+            <p class="text-muted">Sign up in seconds and join a community of thousands of passionate readers and
+              writers.</p>
           </div>
         </div>
         <div class="col-12 col-sm-6 col-xl-4">
           <div class="p-4 border border-secondary rounded shadow-sm  h-100 hover-lift">
-            <div class="d-inline-flex align-items-center justify-content-center bg-primary text-white rounded-circle mb-4" style="width: 60px; height: 60px; font-size: 24px;">
+            <div
+              class="d-inline-flex align-items-center justify-content-center bg-primary text-white rounded-circle mb-4"
+              style="width: 60px; height: 60px; font-size: 24px;">
               2
             </div>
             <h4 class="fw-bold mb-3">Write or Read</h4>
-            <p class="text-muted">Publish your own fan fiction stories or discover amazing new worlds created by others.</p>
+            <p class="text-muted">Publish your own fan fiction stories or discover amazing new worlds created by others.
+            </p>
           </div>
         </div>
         <div class="col-12 col-sm-6 col-xl-4">
           <div class="p-4 border border-secondary rounded shadow-sm  h-100 hover-lift">
-            <div class="d-inline-flex align-items-center justify-content-center bg-primary text-white rounded-circle mb-4" style="width: 60px; height: 60px; font-size: 24px;">
+            <div
+              class="d-inline-flex align-items-center justify-content-center bg-primary text-white rounded-circle mb-4"
+              style="width: 60px; height: 60px; font-size: 24px;">
               3
             </div>
             <h4 class="fw-bold mb-3">Engage & Grow</h4>
@@ -378,7 +395,7 @@
     <div class="container py-4">
       <h2 class="mb-3">Ready to Share Your Story?</h2>
       <p class="lead mb-4">Join thousands of writers building incredible fan fiction worlds.</p>
-      <a href="dashboard.html" class="btn-cta-premium">Create Free Account <i class="ph-bold ph-arrow-right"></i></a>
+      <a href="user-dashboard.html" class="btn-cta-premium">Create Free Account <i class="ph-bold ph-arrow-right"></i></a>
     </div>
   </section>
 
@@ -388,19 +405,23 @@
       <div class="row g-4">
         <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 text-start">
           <a class="navbar-brand mb-3 justify-content-start" href="index.html">
-            <i class="ph-fill ph-book-open-text me-2 text-primary" style="font-size: 1.5rem;"></i>
-            FanFicHub
+            <img src="assets/images/logimg_light.png" alt="FanFicHub Logo" class="logo-img logo-light">
+            <img src="assets/images/logimg_dark.png" alt="FanFicHub Logo" class="logo-img logo-dark">
           </a>
-          <p class="text-muted"><bdi>Empowering writers to share their imagination with readers around the world.</bdi></p>
+          <p class="text-muted"><bdi>Empowering writers to share their imagination with readers around the world.</bdi>
+          </p>
           <div class="d-flex gap-3 mt-4">
-            <a href="#" class="text-muted hover-primary" aria-label="Facebook"><i class="ph-fill ph-facebook-logo fs-4"></i></a>
-            <a href="#" class="text-muted hover-primary" aria-label="LinkedIn"><i class="ph-fill ph-linkedin-logo fs-4"></i></a>
-            <a href="#" class="text-muted hover-primary" aria-label="Instagram"><i class="ph-fill ph-instagram-logo fs-4"></i></a>
+            <a href="#" class="text-muted hover-primary" aria-label="Facebook"><i
+                class="ph-fill ph-facebook-logo fs-4"></i></a>
+            <a href="#" class="text-muted hover-primary" aria-label="LinkedIn"><i
+                class="ph-fill ph-linkedin-logo fs-4"></i></a>
+            <a href="#" class="text-muted hover-primary" aria-label="Instagram"><i
+                class="ph-fill ph-instagram-logo fs-4"></i></a>
             <a href="#" class="text-muted hover-primary" aria-label="X"><i class="ph-fill ph-x-logo fs-4"></i></a>
           </div>
         </div>
         <div class="col-lg-2 col-md-6 mb-4 mb-lg-0 text-start">
-          <h4 class="footer-title h6">Quick Links</h4>
+          <h4 class="footer-title">Quick Links</h4>
           <ul class="list-unstyled p-0">
             <li class="mb-2"><a href="about.html">About Us</a></li>
             <li class="mb-2"><a href="blog.html">Community</a></li>
@@ -408,7 +429,7 @@
           </ul>
         </div>
         <div class="col-lg-2 col-md-6 mb-4 mb-lg-0 text-start">
-          <h4 class="footer-title h6">Explore</h4>
+          <h4 class="footer-title">Explore</h4>
           <ul class="list-unstyled p-0">
             <li class="mb-2"><a href="explore-stories.html">Top Stories</a></li>
             <li class="mb-2"><a href="fandoms.html">Trending Fandoms</a></li>
@@ -416,7 +437,7 @@
           </ul>
         </div>
         <div class="col-lg-4 col-md-6 mb-4 mb-lg-0 text-start">
-          <h4 class="footer-title h6">Newsletter</h4>
+          <h4 class="footer-title">Newsletter</h4>
           <p class="text-muted small"><bdi>Subscribe to get the latest writing tips and updates.</bdi></p>
           <form class="d-flex flex-column flex-sm-row gap-2 needs-validation" novalidate>
             <input type="email" class="form-control form-control-custom" placeholder="Enter Email" required>

@@ -19,24 +19,17 @@
   <nav class="navbar navbar-expand-xl navbar-custom sticky-top bg-white border-bottom shadow-sm">
     <div class="container-fluid px-3 px-md-4">
       <a class="navbar-brand fw-bold" href="index.html">
-        <i class="ph-fill ph-book-open-text text-primary" style="font-size: 1.5rem;"></i>
-        <span class="ms-1">FanFicHub</span>
+        <img src="assets/images/logimg_light.png" alt="FanFicHub Logo" class="logo-img logo-light">
+        <img src="assets/images/logimg_dark.png" alt="FanFicHub Logo" class="logo-img logo-dark">
       </a>
       
       <div class="d-flex ms-auto gap-2 gap-md-3 align-items-center">
         <button id="themeToggle" class="btn btn-outline-secondary btn-sm border-0 px-1" aria-label="Toggle Theme"><i class="ph-fill ph-moon-stars fs-5"></i></button>
         <button id="rtlToggle" class="btn btn-outline-secondary btn-sm border-0 px-1" aria-label="Toggle RTL"><i class="ph-bold ph-arrows-left-right fs-5"></i></button>
         
-        <div class="dropdown">
-          <a href="#" class="d-flex align-items-center link-dark text-decoration-none border border-dark rounded px-1 py-1 bg-white" id="dropdownUser1" data-bs-toggle="dropdown" aria-expanded="false">
-            <img src="https://i.pravatar.cc/80?img=47" alt="User" width="26" height="26" class="rounded-circle">
-            <i class="ph-bold ph-caret-down ms-1" style="font-size: 0.8rem;"></i>
-          </a>
-          <ul class="dropdown-menu dropdown-menu-end text-small shadow" aria-labelledby="dropdownUser1">
-            <li><a class="dropdown-item" href="dashboard.html"><i class="ph-fill ph-user-switch me-2"></i>Switch to Writer</a></li>
-            <li><hr class="dropdown-divider"></li>
-            <li><a class="dropdown-item text-danger" href="index.html"><i class="ph-bold ph-sign-out me-2"></i>Sign out</a></li>
-          </ul>
+        <div class="d-flex align-items-center gap-2 user-header-profile rounded-pill shadow-sm">
+          <img src="https://i.pravatar.cc/80?img=47" alt="User" width="30" height="30" class="rounded-circle">
+          <span class="fw-semibold text-dark small d-none d-sm-inline-block">Alex Mercer</span>
         </div>
 
         <button class="btn text-dark p-0 border-0 d-md-none ms-1 text-decoration-none" type="button" data-bs-toggle="collapse" data-bs-target="#sidebarMenu" aria-controls="sidebarMenu" aria-expanded="false" aria-label="Toggle sidebar">
@@ -77,6 +70,11 @@
                 <i class="ph-fill ph-gear me-2"></i>Settings
               </a>
             </li>
+            <li class="nav-item mt-4 pt-3 border-top border-secondary border-opacity-10">
+              <a class="nav-link text-danger hover-lift rounded" href="index.html">
+                <i class="ph-bold ph-sign-out me-2"></i>Sign out
+              </a>
+            </li>
           </ul>
         </div>
       </nav>
@@ -87,7 +85,7 @@
           <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-75"></div>
           <div class="position-relative z-1 d-flex w-100 justify-content-between align-items-center pt-2">
             <div>
-              <h1 class="h2 fw-bold mb-0"><span class="gradient-text">User Dashboard</span></h1>
+              <h1 class="fw-bold mb-0"><span class="gradient-text">Dashboard</span></h1>
             </div>
             <div class="btn-toolbar mb-2 mb-md-0">
               <button type="button" class="btn btn-primary-custom fw-bold shadow-sm btn-dash-action">
@@ -138,7 +136,7 @@
         </div>
 
         <!-- Recent Stories List -->
-        <h3 class="h4 mb-3 fw-bold"><span class="gradient-text">Recent Stories</span></h3>
+        <h3 class="mb-3 fw-bold"><span class="gradient-text">Recent Stories</span></h3>
         <div class="card premium-hover shadow-sm border-0 mb-4 bg-white">
           <div class="table-responsive">
             <table class="table table-hover align-middle mb-0">
