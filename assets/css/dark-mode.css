@@ -142,10 +142,45 @@
   color: var(--text-main) !important;
 }
 
-[data-theme="dark"] .sidebar .nav-link:hover,
-[data-theme="dark"] .sidebar-menu .nav-link:hover {
+[data-theme="dark"] .sidebar .nav-link:not(.text-danger):hover,
+[data-theme="dark"] .sidebar-menu .nav-link:not(.text-danger):hover {
   background-color: var(--color-primary);
   color: #fff !important;
+}
+
+/* Ensure text-danger links (like Sign out) remain red in dark mode */
+[data-theme="dark"] .sidebar .nav-link.text-danger,
+[data-theme="dark"] .sidebar-menu .nav-link.text-danger,
+[data-theme="dark"] .sidebar .nav-link.text-danger i,
+[data-theme="dark"] .sidebar-menu .nav-link.text-danger i {
+  color: #dc3545 !important;
+}
+
+[data-theme="dark"] .sidebar .nav-link.text-danger:hover,
+[data-theme="dark"] .sidebar-menu .nav-link.text-danger:hover {
+  background-color: rgba(220, 53, 69, 0.15) !important;
+  color: #dc3545 !important;
+}
+
+
+/* Active/Highlighted Sidebar Item in Dark Mode */
+[data-theme="dark"] .sidebar .nav-link[aria-current="page"],
+[data-theme="dark"] .sidebar-menu .nav-link[aria-current="page"],
+[data-theme="dark"] .sidebar .nav-link.active,
+[data-theme="dark"] .sidebar-menu .nav-link.active,
+[data-theme="dark"] .sidebar .nav-link.text-primary,
+[data-theme="dark"] .sidebar-menu .nav-link.text-primary {
+  background-color: rgba(124, 58, 237, 0.25) !important;
+  color: #c084fc !important;
+}
+
+[data-theme="dark"] .sidebar .nav-link[aria-current="page"] i,
+[data-theme="dark"] .sidebar-menu .nav-link[aria-current="page"] i,
+[data-theme="dark"] .sidebar .nav-link.active i,
+[data-theme="dark"] .sidebar-menu .nav-link.active i,
+[data-theme="dark"] .sidebar .nav-link.text-primary i,
+[data-theme="dark"] .sidebar-menu .nav-link.text-primary i {
+  color: #c084fc !important;
 }
 
 [data-theme="dark"] .link-dark {
@@ -402,6 +437,22 @@
 
 [data-theme="dark"] .logo-dark {
   display: inline-block !important;
+}
+
+/* Form Switches and Checkboxes in Dark Mode */
+[data-theme="dark"] .form-check-input {
+  border-color: rgba(255, 255, 255, 0.4) !important;
+  background-color: rgba(255, 255, 255, 0.1) !important;
+}
+
+[data-theme="dark"] .form-switch .form-check-input {
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23cccccc'/%3e%3c/svg%3e") !important;
+}
+
+[data-theme="dark"] .form-switch .form-check-input:checked {
+  background-color: var(--color-primary) !important;
+  border-color: var(--color-primary) !important;
+  background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='-4 -4 8 8'%3e%3ccircle r='3' fill='%23ffffff'/%3e%3c/svg%3e") !important;
 }
 
 

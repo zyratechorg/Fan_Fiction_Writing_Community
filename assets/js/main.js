@@ -57,4 +57,73 @@ document.addEventListener('DOMContentLoaded', () => {
       form.classList.add('was-validated');
     }, false);
   });
+
+  // Dynamic Dashboard Menu Relocation for Mobile
+  function handleMobileDashboardMenus() {
+    const sidebarMenu = document.getElementById('sidebarMenu');
+    if (!sidebarMenu) return;
+
+    const themeToggle = document.getElementById('themeToggle');
+    const rtlToggle = document.getElementById('rtlToggle');
+    const profile = document.querySelector('.user-header-profile');
+
+    let navContainer = document.querySelector('.navbar-custom .d-flex.ms-auto') 
+                    || document.querySelector('.navbar .d-flex.ms-auto');
+    
+    if (!navContainer) return;
+
+    let mobileContainer = document.getElementById('sidebarMobileActions');
+
+    if (window.innerWidth <= 1100) {
+      if (!mobileContainer) {
+        mobileContainer = document.createElement('div');
+        mobileContainer.id = 'sidebarMobileActions';
+        mobileContainer.className = 'd-flex flex-column gap-3 p-3 mt-3 border-top';
+        const stickyDiv = sidebarMenu.querySelector('.sidebar-sticky') || sidebarMenu;
+        stickyDiv.appendChild(mobileContainer);
+      }
+      
+      if (themeToggle && themeToggle.parentElement !== mobileContainer) {
+        let toggleRow = mobileContainer.querySelector('.mobile-toggle-row');
+        if (!toggleRow) {
+          toggleRow = document.createElement('div');
+          toggleRow.className = 'd-flex gap-3 justify-content-center';
+          mobileContainer.appendChild(toggleRow);
+        }
+        toggleRow.appendChild(themeToggle);
+        if (rtlToggle) toggleRow.appendChild(rtlToggle);
+      }
+      if (profile && profile.parentElement !== mobileContainer) {
+        const profileText = profile.querySelector('span');
+        if (profileText) {
+          profileText.classList.remove('d-none');
+          profileText.classList.add('text-body');
+        }
+        mobileContainer.appendChild(profile);
+      }
+    } else {
+      if (mobileContainer) {
+        const toggleBtn = navContainer.querySelector('button[data-bs-target="#sidebarMenu"]') 
+                       || navContainer.querySelector('.navbar-toggler');
+        if (themeToggle) {
+          navContainer.insertBefore(themeToggle, toggleBtn);
+        }
+        if (rtlToggle) {
+          navContainer.insertBefore(rtlToggle, toggleBtn);
+        }
+        if (profile) {
+          const profileText = profile.querySelector('span');
+          if (profileText) {
+            profileText.classList.add('d-none');
+            profileText.classList.remove('text-body');
+          }
+          navContainer.insertBefore(profile, toggleBtn);
+        }
+        mobileContainer.remove();
+      }
+    }
+  }
+
+  window.addEventListener('resize', handleMobileDashboardMenus);
+  handleMobileDashboardMenus();
 });
