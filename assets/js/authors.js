@@ -1,6 +1,6 @@
 
 document.addEventListener('DOMContentLoaded', () => {
-    const authorsPerPage = 6;
+    const authorsPerPage = 12;
     const authorItems = Array.from(document.querySelectorAll('.author-item'));
     const paginationContainer = document.querySelector('.pagination');
     
@@ -44,6 +44,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!paginationContainer || authorItems.length === 0) return;
     
     const totalPages = Math.ceil(authorItems.length / authorsPerPage);
+    if (totalPages <= 1) {
+        paginationContainer.style.display = 'none';
+    }
     let currentPage = 1;
 
     function renderAuthors(page) {
