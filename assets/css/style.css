@@ -58,7 +58,7 @@ h1.fw-bolder,
 }
 
 h2 {
-  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-size: clamp(2.0rem, 4vw, 3.0rem);
   line-height: 1.15;
   letter-spacing: -0.015em;
 }
@@ -71,7 +71,7 @@ h2.fw-bolder {
 }
 
 h3 {
-  font-size: clamp(1.5rem, 3vw, 2.5rem) !important;
+  font-size: clamp(1.0rem, 3vw, 2.0rem) !important;
   line-height: 1.25;
 }
 
@@ -104,7 +104,7 @@ section h1 {
 .hero-section h2,
 main h2,
 section h2 {
-  font-size: clamp(2.5rem, 4vw, 3.5rem) !important;
+  font-size: clamp(2.0rem, 4vw, 3.0rem) !important;
   line-height: 1.15 !important;
   letter-spacing: -0.015em !important;
   font-weight: 540 !important;
@@ -113,7 +113,7 @@ section h2 {
 .hero-section h3,
 main h3,
 section h3 {
-  font-size: clamp(1.5rem, 3vw, 2.5rem) !important;
+  font-size: clamp(1.0rem, 3vw, 2.0rem) !important;
   line-height: 1.25 !important;
   font-weight: 520 !important;
 }
